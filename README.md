@@ -1,6 +1,6 @@
 # GDG on Campus CIC · Data Science & AI Track
 
-Hi, I'm Abdullah Alrefai, a first-year Artificial Intelligence (AI) student at the Canadian International College.
+Hi, I'm Abdullah Alrefai, a first-year Artificial Intelligence (AI) student.
 This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
 from Python basics to data analysis, machine learning, deep learning and LLM apps.
 
